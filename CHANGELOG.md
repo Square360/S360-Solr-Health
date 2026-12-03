@@ -1,3 +1,9 @@
+# Release 1.1.1 (2026-12-03)
+
+### Bug Fixes
+
+* (): collapse the Query section of the Solr console by default (7452fed)
+
 # Release 1.1.0 (2026-10-19)
 
 ### Features
